@@ -13,10 +13,10 @@ const Button = ({
   ...props 
 }) => {
   const variants = {
-    primary: 'bg-gradient-to-r from-primary-500 to-primary-600 text-white hover:shadow-lg hover:shadow-primary-500/30 hover:scale-105',
-    secondary: 'bg-gray-200 text-gray-900 hover:bg-gray-300 border border-gray-300 dark:bg-gray-800 dark:text-white dark:hover:bg-gray-700 dark:border-gray-700',
-    outline: 'border-2 border-primary-500 text-primary-400 hover:bg-primary-500 hover:text-white',
-    ghost: 'text-gray-600 hover:text-gray-950 hover:bg-gray-200 dark:text-gray-300 dark:hover:text-white dark:hover:bg-gray-800',
+    primary: 'bg-linear-to-r from-[var(--primary)] to-[var(--accent)] text-[#f6f7fd] hover:shadow-lg hover:shadow-accent-500/30 hover:scale-105',
+    secondary: 'bg-primary-100 text-[#060714] hover:bg-primary-200 border border-primary-300/60 dark:bg-[var(--secondary)] dark:text-[#f6f7fd] dark:hover:bg-secondary-400/80 dark:border-accent-500/40',
+    outline: 'border-2 border-[var(--primary)] text-[var(--primary)] hover:bg-[var(--primary)] hover:text-[#f6f7fd] dark:border-accent-400 dark:text-accent-300 dark:hover:bg-[var(--accent)] dark:hover:border-[var(--accent)] dark:hover:text-[#f6f7fd]',
+    ghost: 'text-slate-600 hover:text-[#060714] hover:bg-primary-100/70 dark:text-[#b4b7d6] dark:hover:text-[#f6f7fd] dark:hover:bg-secondary-500/30',
     danger: 'bg-red-500 text-white hover:bg-red-600',
   }
 

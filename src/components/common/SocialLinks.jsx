@@ -16,7 +16,7 @@ const SocialLinks = ({ className = '', iconSize = 24 }) => {
           href={social.href}
           target="_blank"
           rel="noopener noreferrer"
-          className="p-3 text-blue-700 hover:text-blue-500 hover:bg-gray-200 rounded-full transition-all duration-300 dark:text-gray-400 dark:hover:text-white dark:hover:bg-gray-800"
+          className="p-3 text-[var(--primary)] hover:text-[var(--accent)] hover:bg-primary-500/10 rounded-full transition-all duration-300 dark:text-[#b4b7d6] dark:hover:text-[#f6f7fd] dark:hover:bg-secondary-500/40"
           aria-label={social.label}
         >
           <social.icon size={iconSize} />

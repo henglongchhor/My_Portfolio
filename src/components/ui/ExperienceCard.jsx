@@ -18,7 +18,7 @@ const ExperienceCard = ({ experience, isLast = false }) => {
   return (
     <div className="glass-effect relative rounded-2xl p-5 pl-10 sm:p-6 sm:pl-12">
       {!isLast && (
-        <div className="absolute left-6 top-12 bottom-0 w-0.5 bg-linear-to-b from-primary-500 to-primary-600 opacity-30" />
+        <div className="absolute left-6 top-12 bottom-0 w-0.5 bg-linear-to-b from-[var(--primary)] to-[var(--accent)] opacity-45" />
       )}
       
       <div
@@ -42,11 +42,11 @@ const ExperienceCard = ({ experience, isLast = false }) => {
       </div>
 
       <div className="flex flex-col md:flex-row md:items-center justify-between mb-2">
-        <h3 className="text-xl font-semibold text-gray-900 dark:text-white">{localize(experience, 'company')}</h3>
-        <span className="text-primary-400 text-base font-medium">{experience.period}</span>
+        <h3 className="text-xl font-semibold text-[#060714] dark:text-[#f6f7fd]">{localize(experience, 'company')}</h3>
+        <span className="text-primary-500 text-base font-medium dark:text-accent-300">{experience.period}</span>
       </div>
-      <h4 className="text-gray-600 mb-3 dark:text-gray-400">{localize(experience, 'position')}</h4>
-      <p className="text-gray-600 text-base leading-relaxed dark:text-gray-400">
+      <h4 className="text-slate-600 mb-3 dark:text-[#b4b7d6]">{localize(experience, 'position')}</h4>
+      <p className="text-slate-600 text-base leading-relaxed dark:text-[#b4b7d6]">
         {localize(experience, 'description')}
       </p>
     </div>

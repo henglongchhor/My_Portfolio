@@ -28,10 +28,10 @@ const About = () => {
             <h3 className="text-2xl font-bold mb-4">
               {t('about.headingPrefix')} <span className="gradient-text">{t('about.role')}</span>
             </h3>
-            <p className="text-gray-600 mb-4 leading-relaxed dark:text-gray-400">
+            <p className="text-slate-600 mb-4 leading-relaxed dark:text-[#b4b7d6]">
               {t('about.paragraphOne')}
             </p>
-            <p className="text-gray-600 mb-6 leading-relaxed dark:text-gray-400">
+            <p className="text-slate-600 mb-6 leading-relaxed dark:text-[#b4b7d6]">
               {t('about.paragraphTwo')}
             </p>
             <div className="flex flex-wrap gap-4">
@@ -61,7 +61,7 @@ const About = () => {
                 <div className="text-3xl md:text-4xl font-bold gradient-text mb-2">
                   {stat.value}
                 </div>
-                <div className="text-base text-gray-600 dark:text-gray-400">{stat.label}</div>
+                <div className="text-base text-slate-600 dark:text-[#b4b7d6]">{stat.label}</div>
               </motion.div>
             ))}
           </motion.div>

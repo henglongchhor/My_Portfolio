@@ -100,7 +100,7 @@ const TextType = ({
     showCursor && !cursorIsHidden && (
       <span
         aria-hidden="true"
-        className={`ml-1 inline-block text-primary-500 ${cursorClassName}`}
+        className={`ml-1 inline-block text-primary-500 dark:text-accent-400 ${cursorClassName}`}
         style={{
           animation: `text-type-cursor ${cursorBlinkDuration * 2}s ease-in-out infinite`,
           WebkitTextFillColor: 'currentColor',

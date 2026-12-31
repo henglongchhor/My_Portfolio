@@ -1,6 +1,6 @@
 import { forwardRef, useCallback, useEffect, useImperativeHandle, useRef, useState } from 'react'
 
-const DEFAULT_COLORS = ['#6366f1', '#818cf8', '#c084fc', '#34d399', '#fbbf24']
+const DEFAULT_COLORS = ['#2a34bb', '#5c6be8', '#3e1a74', '#6826a6', '#c792f4']
 
 export const Confetti = forwardRef(function Confetti(
   {

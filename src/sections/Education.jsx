@@ -58,29 +58,29 @@ const Education = () => {
           {education.map((edu, index) => (
             <article
               key={edu.degree}
-              className="glass-effect relative flex h-full flex-col overflow-hidden rounded-2xl p-5 shadow-sm transition-colors hover:border-primary-400/60 sm:p-6"
+              className="glass-effect relative flex h-full flex-col overflow-hidden rounded-2xl p-5 shadow-sm transition-colors hover:border-accent-500/60 sm:p-6"
             >
-              <div className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-linear-to-r from-primary-400 via-primary-500 to-violet-500" />
-              <div className="pointer-events-none absolute -right-4 -top-8 text-8xl font-bold leading-none text-primary-500/5 dark:text-primary-400/5">
+              <div className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-linear-to-r from-[var(--primary)] via-[var(--secondary)] to-[var(--accent)]" />
+              <div className="pointer-events-none absolute -right-4 -top-8 text-8xl font-bold leading-none text-primary-500/8 dark:text-accent-400/10">
                 {String(index + 1).padStart(2, '0')}
               </div>
 
               <div className="relative flex h-full flex-col">
                 <div className="flex items-start justify-between gap-4">
                   <EducationLogo educationItem={edu} />
-                  <span className="rounded-full border border-primary-500/20 bg-primary-500/10 px-3 py-1.5 text-base font-semibold tracking-wide text-primary-600 dark:text-primary-300">
+                  <span className="rounded-full border border-primary-500/25 bg-primary-500/10 px-3 py-1.5 text-base font-semibold tracking-wide text-primary-600 dark:border-accent-500/35 dark:bg-secondary-500/35 dark:text-accent-300">
                     {edu.period}
                   </span>
                 </div>
 
                 <div className="mt-6">
-                  <h3 className="text-xl font-bold tracking-tight text-gray-950 sm:text-2xl dark:text-white">
+                  <h3 className="text-xl font-bold tracking-tight text-[#060714] sm:text-2xl dark:text-[#f6f7fd]">
                     {localize(edu, 'degree')}
                   </h3>
-                  <p className="mt-2 text-base font-semibold text-blue-800 dark:text-pink-300">
+                  <p className="mt-2 text-base font-semibold text-[var(--primary)] dark:text-primary-300">
                     {localize(edu, 'institution')}
                   </p>
-                  <p className="mt-4 max-w-2xl text-base leading-relaxed text-gray-600 dark:text-gray-400">
+                  <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 dark:text-[#b4b7d6]">
                     {localize(edu, 'description')}
                   </p>
                 </div>

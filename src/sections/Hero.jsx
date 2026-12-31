@@ -22,7 +22,7 @@ const Hero = () => {
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.2 }}
-              className="inline-block px-4 py-2 mb-6 text-base font-medium text-primary-400 bg-primary-500/10 border border-primary-500/20 rounded-full"
+              className="inline-block px-4 py-2 mb-6 text-base font-medium text-primary-500 bg-primary-500/10 border border-primary-500/25 rounded-full dark:text-accent-300 dark:bg-secondary-500/35 dark:border-accent-500/40"
             >
               {t('hero.welcome')}
             </motion.div>
@@ -54,7 +54,7 @@ const Hero = () => {
                 />
               </span>
               <br />
-              <span className="text-2xl md:text-3xl lg:text-4xl text-gray-600 dark:text-gray-400">
+              <span className="text-2xl md:text-3xl lg:text-4xl text-slate-600 dark:text-[#b4b7d6]">
                 {t('hero.role')}
               </span>
             </motion.h1>
@@ -63,7 +63,7 @@ const Hero = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4 }}
-              className="text-lg text-gray-600 max-w-xl mx-auto lg:mx-0 mb-8 dark:text-gray-400"
+              className="text-lg text-slate-600 max-w-xl mx-auto lg:mx-0 mb-8 dark:text-[#b4b7d6]"
             >
               {t('hero.description')}
             </motion.p>
@@ -78,7 +78,7 @@ const Hero = () => {
             className="flex-1 flex justify-center"
           >
             <div className="relative">
-              <div className="w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden border-4 border-primary-500 shadow-2xl shadow-primary-500/20 bg-linear-to-br from-primary-100 to-primary-300 dark:from-primary-950 dark:to-gray-800">
+              <div className="w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden border-4 border-[var(--primary)] shadow-2xl shadow-accent-500/30 bg-linear-to-br from-primary-100 to-accent-300/40 dark:border-accent-500 dark:from-primary-950 dark:to-secondary-900">
                 <img
                   src="/Hero/image.png"
                   alt={t('hero.profileAlt')}
@@ -91,7 +91,7 @@ const Hero = () => {
                 />
               </div>
               <div className="absolute -bottom-4 -right-4 glass-effect px-6 py-3 rounded-full animate-float">
-                <span className="text-base font-semibold text-primary-400">{t('hero.available')}</span>
+                <span className="text-base font-semibold text-primary-500 dark:text-accent-300">{t('hero.available')}</span>
               </div>
             </div>
           </motion.div>

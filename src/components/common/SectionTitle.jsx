@@ -14,7 +14,7 @@ const SectionTitle = ({
       ${className}
     `}>
       {badge && (
-        <span className="inline-block px-4 py-1.5 mb-4 text-base font-medium text-primary-400 bg-primary-500/10 border border-primary-500/20 rounded-full">
+        <span className="inline-block px-4 py-1.5 mb-4 text-base font-medium text-primary-500 bg-primary-500/10 border border-primary-500/25 rounded-full dark:text-accent-300 dark:bg-secondary-500/35 dark:border-accent-500/40">
           {badge}
         </span>
       )}
@@ -22,7 +22,7 @@ const SectionTitle = ({
         <span className="gradient-text">{title}</span>
       </h2>
       {subtitle && (
-        <p className="text-gray-600 max-w-2xl mx-auto text-lg dark:text-gray-400">
+        <p className="text-slate-600 max-w-2xl mx-auto text-lg dark:text-[#b4b7d6]">
           {subtitle}
         </p>
       )}

@@ -27,15 +27,15 @@ const Certificates = () => {
             >
               <article className="glass-effect group flex min-h-60 h-full overflow-hidden rounded-2xl transition-transform duration-300 hover:scale-105">
                 <div className="flex w-full flex-col p-5 sm:p-6">
-                  <h3 className="mb-2 text-xl font-bold text-gray-950 dark:text-white">
+                  <h3 className="mb-2 text-xl font-bold text-[#060714] dark:text-[#f6f7fd]">
                     {localize(cert, 'name')}
                   </h3>
-                  <p className="mb-4 text-base text-gray-600 dark:text-gray-400">
+                  <p className="mb-4 text-base text-slate-600 dark:text-[#b4b7d6]">
                     {cert.issuer}
                   </p>
 
                   <div className="mb-4 flex flex-wrap gap-2">
-                    <span className="rounded-full border border-primary-500/20 bg-primary-500/10 px-3 py-1 text-base font-medium text-primary-500">
+                    <span className="rounded-full border border-primary-500/25 bg-primary-500/10 px-3 py-1 text-base font-medium text-primary-500 dark:border-accent-500/35 dark:bg-secondary-500/35 dark:text-accent-300">
                       {cert.date}
                     </span>
                   </div>
@@ -44,7 +44,7 @@ const Certificates = () => {
                     href={cert.image}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-auto inline-flex w-full items-center justify-center rounded-lg border-2 border-primary-500 px-4 py-2 text-base font-semibold text-primary-500 transition-all duration-300 hover:bg-primary-500 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-500"
+                    className="mt-auto inline-flex w-full items-center justify-center rounded-lg border-2 border-[var(--primary)] px-4 py-2 text-base font-semibold text-[var(--primary)] transition-all duration-300 hover:bg-[var(--primary)] hover:text-[#f6f7fd] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)] dark:border-accent-500 dark:text-accent-300 dark:hover:bg-[var(--accent)] dark:hover:text-[#f6f7fd] dark:focus-visible:outline-[var(--accent)]"
                   >
                     {t('certificates.view')}
                   </a>

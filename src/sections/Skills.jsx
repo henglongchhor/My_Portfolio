@@ -24,11 +24,11 @@ const SkillLoopItem = ({ skill }) => {
   const Icon = skill.icon
 
   return (
-    <div className="glass-effect flex min-w-48 items-center gap-4 rounded-2xl px-5 py-4 shadow-sm transition-colors hover:border-primary-400/70 hover:bg-primary-500/10">
+    <div className="glass-effect flex min-w-48 items-center gap-4 rounded-2xl px-5 py-4 shadow-sm transition-colors hover:border-accent-400/70 hover:bg-secondary-500/20">
       <span className={`text-4xl ${skill.iconClass}`} aria-hidden="true">
         <Icon />
       </span>
-      <span className="whitespace-nowrap text-base font-semibold text-gray-800 dark:text-gray-100">
+      <span className="whitespace-nowrap text-base font-semibold text-slate-800 dark:text-[#f6f7fd]">
         {skill.name}
       </span>
     </div>

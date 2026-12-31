@@ -275,8 +275,8 @@ export const LogoLoop = React.memo(({
       isVertical ? 'overflow-hidden h-full inline-block' : 'overflow-x-hidden',
       '[--logoloop-gap:32px]',
       '[--logoloop-logoHeight:28px]',
-      '[--logoloop-fadeColorAuto:#ffffff]',
-      'dark:[--logoloop-fadeColorAuto:#0b0b0b]',
+      '[--logoloop-fadeColorAuto:#f6f7fd]',
+      'dark:[--logoloop-fadeColorAuto:#010104]',
       scaleOnHover && 'py-[calc(var(--logoloop-logoHeight)*0.1)]',
       className
     ), [isVertical, scaleOnHover, className]);
